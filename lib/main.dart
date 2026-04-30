@@ -33,10 +33,10 @@ class _LitsUserDataPageState extends State<LitsUserDataPage> {
   final TextEditingController umurCtrl = TextEditingController();
 
   List<UserModel> userList = [
-    UserModel(1, nama: "Arfian", umur: 22),
-    UserModel(2, nama: "Sugeng", umur: 24),
-    UserModel(3, nama: "Sopo", umur: 35),
-    UserModel(4, nama: "Papa", umur: 12),
+    UserModel(1, nama: "Satu", umur: 10),
+    UserModel(2, nama: "Dua", umur: 20),
+    UserModel(3, nama: "Tiga", umur: 30),
+    UserModel(4, nama: "Empat", umur: 40),
   ];
 
   void form(int? id) {
